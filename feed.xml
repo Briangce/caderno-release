@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Notas de versão · Trama</title>
+    <link>https://briangce.github.io/caderno-release/</link>
+    <description>Histórico de atualizações do produto.</description>
+    <language>pt-BR</language>
+    <item>
+      <title>v2.8.0 · Planeje a semana em conjunto</title>
+      <link>https://briangce.github.io/caderno-release/#versao-2.8.0</link>
+      <guid>https://briangce.github.io/caderno-release/#versao-2.8.0</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A visão semanal reúne tarefas com prazo, responsáveis e mudanças recentes em uma única tela.</description>
+    </item>
+    <item>
+      <title>v2.7.1 · Anexos mantêm seus nomes</title>
+      <link>https://briangce.github.io/caderno-release/#versao-2.7.1</link>
+      <guid>https://briangce.github.io/caderno-release/#versao-2.7.1</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Correção para arquivos com acentos, números e espaços no nome.</description>
+    </item>
+    <item>
+      <title>v2.7.0 · Um novo formato para as exportações</title>
+      <link>https://briangce.github.io/caderno-release/#versao-2.7.0</link>
+      <guid>https://briangce.github.io/caderno-release/#versao-2.7.0</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>As exportações CSV permitem selecionar colunas e definir um intervalo de datas.</description>
+    </item>
+    <item>
+      <title>v2.6.2 · Busca mais ágil em projetos longos</title>
+      <link>https://briangce.github.io/caderno-release/#versao-2.6.2</link>
+      <guid>https://briangce.github.io/caderno-release/#versao-2.6.2</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+      <description>As pesquisas agora mostram correspondências no título de tarefas concluídas.</description>
+    </item>
+  </channel>
+</rss>

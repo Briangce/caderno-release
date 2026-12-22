@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Acompanhe melhorias, correções e novos recursos do Trama.">
+  <title>Notas de versão da Trama</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" type="application/rss+xml" title="Notas de versão da Trama" href="feed.xml">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#versoes">Ir para as notas</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./"><span class="monogram" aria-hidden="true"></span> trama<span>.</span></a>
+      <nav class="header-nav" aria-label="Atalhos">
+        <a href="feed.xml">RSS</a>
+        <button type="button" class="theme-control" aria-pressed="false" hidden>Modo escuro</button>
+      </nav>
+    </div>
+  </header>
+  <main class="layout">
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <p class="kicker">Central de produto</p>
+        <h1 id="title">Notas de versão<span>.</span></h1>
+        <p class="intro-copy">Veja o que mudou no Trama e encontre rapidamente a atualização que afeta o seu trabalho.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="art-window"><i></i><i></i><i></i></span>
+        <span class="art-inspect"><i></i><i></i><i></i></span>
+      </div>
+    </section>
+
+    <form id="filters" class="filters" role="search" hidden>
+      <div class="search">
+        <label for="query">Buscar nas notas</label>
+        <input id="query" name="q" type="search" placeholder="Versão, recurso ou palavra-chave" autocomplete="off">
+      </div>
+      <div class="type-filter">
+        <label for="kind">Tipo de atualização</label>
+        <select id="kind" name="tipo">
+          <option value="">Todas as atualizações</option>
+          <option value="recurso">Novos recursos</option>
+          <option value="melhoria">Melhorias</option>
+          <option value="correcao">Correções</option>
+        </select>
+      </div>
+      <button type="reset">Limpar filtros</button>
+    </form>
+
+    <div class="timeline-title" id="versoes">
+      <h2>Histórico de versões</h2>
+      <p id="count" role="status" hidden></p>
+    </div>
+    <p id="empty" class="empty" hidden>Nenhuma versão corresponde à busca.</p>
+    <section id="releases" aria-label="Versões publicadas">
+      <!-- RELEASES START -->
+      <article class="release" id="versao-2.8.0">
+        <p class="release-date"><time datetime="2026-12-15">15 dez 2026</time><a href="#versao-2.8.0">v2.8.0</a></p>
+        <div class="release-card">
+          <h3>Planeje a semana em conjunto</h3>
+          <p>A visão semanal reúne tarefas com prazo, responsáveis e mudanças recentes em uma única tela.</p>
+          <ul class="updates">
+          <li data-kind="recurso"><span class="badge">Recurso</span><span>Agrupe tarefas por responsável e veja a capacidade de cada pessoa.</span></li>
+          <li data-kind="melhoria"><span class="badge">Melhoria</span><span>O painel lembra a última visualização aberta em cada projeto.</span></li>
+          <li data-kind="correcao"><span class="badge">Correção</span><span>Links para tarefas arquivadas voltaram a exibir uma opção para solicitar acesso.</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="release" id="versao-2.7.1">
+        <p class="release-date"><time datetime="2026-12-04">04 dez 2026</time><a href="#versao-2.7.1">v2.7.1</a></p>
+        <div class="release-card">
+          <h3>Anexos mantêm seus nomes</h3>
+          <p>Correção para arquivos com acentos, números e espaços no nome.</p>
+          <ul class="updates">
+          <li data-kind="correcao"><span class="badge">Correção</span><span>PDFs exportados conservam o nome original quando baixados do histórico.</span></li>
+          <li data-kind="correcao"><span class="badge">Correção</span><span>A lista de anexos preserva a posição depois de fechar a visualização.</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="release" id="versao-2.7.0">
+        <p class="release-date"><time datetime="2026-11-26">26 nov 2026</time><a href="#versao-2.7.0">v2.7.0</a></p>
+        <div class="release-card">
+          <h3>Um novo formato para as exportações</h3>
+          <p>As exportações CSV permitem selecionar colunas e definir um intervalo de datas.</p>
+          <ul class="updates">
+          <li data-kind="recurso"><span class="badge">Recurso</span><span>Selecione quais campos devem aparecer no arquivo de exportação.</span></li>
+          <li data-kind="melhoria"><span class="badge">Melhoria</span><span>Projetos com muitas tarefas passam a exibir o progresso da exportação.</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="release" id="versao-2.6.2">
+        <p class="release-date"><time datetime="2026-11-10">10 nov 2026</time><a href="#versao-2.6.2">v2.6.2</a></p>
+        <div class="release-card">
+          <h3>Busca mais ágil em projetos longos</h3>
+          <p>As pesquisas agora mostram correspondências no título de tarefas concluídas.</p>
+          <ul class="updates">
+          <li data-kind="melhoria"><span class="badge">Melhoria</span><span>Use a busca de títulos concluídos sem sair do projeto.</span></li>
+          <li data-kind="correcao"><span class="badge">Correção</span><span>O resultado volta a aparecer ao retornar da página de detalhes.</span></li>
+          </ul>
+        </div>
+      </article>
+      <!-- RELEASES END -->
+    </section>
+  </main>
+  <footer><div class="footer-inner"><span class="brand">trama<span>.</span></span><small>Demonstração com dados fictícios</small><a href="#title">Voltar ao início ↑</a></div></footer>
+</body>
+</html>
