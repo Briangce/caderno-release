@@ -1,0 +1,14 @@
+name: Solicitar licença do Caderno Release
+description: Peça contato sobre o pacote editável.
+title: "Interesse em licença do Caderno Release"
+body:
+  - type: markdown
+    attributes:
+      value: "Esta consulta é pública. Use apenas informações que você queira publicar."
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Tipo de projeto
+      placeholder: "Exemplo: notas de versão de uma ferramenta interna."
+    validations:
+      required: true

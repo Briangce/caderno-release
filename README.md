@@ -5,3 +5,9 @@ Demonstração de um modelo estático de notas de versão, com quatro lançament
 [Ver a demonstração](https://briangce.github.io/caderno-release/).
 
 Esta demonstração pode ser consultada para avaliação. O nome Trama e o conteúdo desta demonstração são fictícios.
+
+## Modelo para um projeto
+
+Licença por **R$ 189**, em pagamento único, para publicar notas de versão de um projeto. O pacote inclui os arquivos HTML, CSS e JavaScript, os dados de exemplo, o gerador de RSS e o guia de personalização.
+
+[Solicitar licença](https://github.com/Briangce/caderno-release/issues/new?template=licenca.yml). Informe só o tipo de projeto. Os dados de contato e pagamento são combinados em privado.
